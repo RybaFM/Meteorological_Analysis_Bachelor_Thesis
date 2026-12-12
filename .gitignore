@@ -1,0 +1,24 @@
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignored thesis folders & files
+analysis/
+data/
+ideas/
+materials/
+writing/
+report.txt
+Zadanie_BP_Culex_meteo_4.docx
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
