@@ -54,11 +54,27 @@ Conceptually, each hourly value represents the proportion of embryonic developme
 
 Two candidate formulations were evaluated (both returning $0$ for $T < 7\text{ °C}$ and capped at $1/24$ above $30\text{ °C}$):
 
-* **Newton Interpolation (Selected):**
-  $$R_{\text{interp}}(T) = \min\!\left(\frac{1}{720}(T - 7) - \frac{1}{31200}(T - 7)(T - 10) + \frac{229}{43056000}(T - 7)(T - 10)(T - 20),\; \frac{1}{24}\right)$$
+- **Newton Interpolation (Selected):**
 
-* **Quadratic Least-Squares Approximation (Rejected):**
-  $$R_{\text{approx}}(T) = \min\!\left(0.0039105531 - 0.0008720764\,T + 0.0000707447\,T^2,\; \frac{1}{24}\right)$$
+  ```math
+  R_{\text{interp}}(T) =
+  \begin{cases}
+  0, & T < 7, \\
+  5.319 \times 10^{-6}\,T^3 - 2.288 \times 10^{-4}\,T^2 + 4.114 \times 10^{-3}\,T - 0.01941, & 7 \le T \le 30, \\
+  \frac{1}{24}, & T > 30.
+  \end{cases}
+  ```
+
+- **Quadratic Least-Squares Approximation (Rejected):**
+
+  ```math
+  R_{\text{approx}}(T) =
+  \begin{cases}
+  0, & T < 7, \\
+  7.074 \times 10^{-5}\,T^2 - 8.721 \times 10^{-4}\,T + 3.911 \times 10^{-3}, & 7 \le T \le 30, \\
+  \frac{1}{24}, & T > 30.
+  \end{cases}
+  ```
 
 ![Comparison of interpolation and approximation for HRI](temperature_analysis/images/intvsapr.png)
 
