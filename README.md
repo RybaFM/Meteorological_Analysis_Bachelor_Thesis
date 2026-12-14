@@ -35,8 +35,8 @@ complex heat curve patterns, for which linear interpolation is the most precise 
 
 Because observed *Culex pipiens* counts differed significantly between 2024 and 2025, statistical testing was performed to determine whether underlying meteorological conditions also diverged across seasons:
 
-* **Inter-Annual Comparison (2024 vs. 2025):** Paired Student's *t*-tests were applied to evaluate whether meteorological conditions differed significantly between the two study years. Tests showed that year 2025 was warmer than year 2024.
-* **Historical Baseline Comparison (2024 & 2025 vs. 2013–2023):** Each study year was tested against an 11-year historical baseline (2013–2023, to be expanded with additional years) using Crawford-Howell test to assess whether 2024 or 2025 deviated significantly from long-term regional norms. Tests showed that 2025 was exceptionally close to being a statistical anomaly (p = 0.059).
+* **Inter-Annual Comparison (2024 vs. 2025):** Paired Student's *t*-tests were applied to evaluate whether meteorological conditions differed significantly between the two study years. Tests showed that year 2024 was warmer than year 2025.
+* **Historical Baseline Comparison (2024 & 2025 vs. 2013–2023):** Each study year was tested against an 11-year historical baseline (2013–2023, to be expanded with additional years) using Crawford-Howell test to assess whether 2024 or 2025 deviated significantly from long-term regional norms. Tests showed that 2024 was exceptionally close to being a statistical anomaly (p = 0.059).
 
 #### Self-Contained Diurnal Heat-Curve Imputation (2013–2023)
 Rather than downloading paired alternative-station records for the 2013–2023 historical baseline, missing temperature values were reconstructed using a custom, single-station **diurnal heat-curve scaling** algorithm (`code/cleaning.py`):
